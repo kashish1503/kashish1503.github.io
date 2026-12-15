@@ -451,7 +451,7 @@ try{const t=localStorage.getItem("kk-theme");if(t)root.dataset.theme=t}catch(e){
 const hdr=document.getElementById("top");
 addEventListener("scroll",()=>hdr.classList.toggle("sc",scrollY>8),{passive:true});
 
-const words=["MLOps engineer","ML engineer","builder of voice agents","IIT Delhi graduate"];
+const words=["MLOps engineer","ML engineer","IIT Delhi graduate"];
 const tw=document.getElementById("tw");
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
  let w=0,c=words[0].length,del=true;
